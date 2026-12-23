@@ -86,3 +86,37 @@ MIT — see `LICENSE`.
 ![Fitness Tracking Analytics repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=fitness-tracking-analytics&theme=tokyonight&hide_border=true)
 
 [🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+
+## Visual Identity and Analytics Guide
+
+<p align="center">
+  <img src="assets/logo-analytics.svg" alt="Fitness Tracking Analytics logo" width="180">
+</p>
+
+<p align="center">
+  <img src="assets/banner.svg" alt="Fitness Tracking Analytics banner" width="900">
+</p>
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img alt="JSON storage" src="https://img.shields.io/badge/Storage-JSON-000000?style=for-the-badge&logo=json&logoColor=white">
+  <img alt="Markdown reports" src="https://img.shields.io/badge/Reports-Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white">
+</p>
+
+| Area | Mark | Output |
+|---|---|---|
+| Workouts | ![Workouts](https://img.shields.io/badge/Workouts-0F766E?style=flat-square&logo=python&logoColor=white) | Totals, records, weekly volume |
+| Nutrition | ![Nutrition](https://img.shields.io/badge/Nutrition-D97706?style=flat-square&logo=python&logoColor=white) | Macros, hydration, energy balance |
+| Sleep | ![Sleep](https://img.shields.io/badge/Sleep-7C3AED?style=flat-square&logo=python&logoColor=white) | Debt, quality, consistency |
+| Heart rate | ![Heart rate](https://img.shields.io/badge/Heart_Rate-E11D48?style=flat-square&logo=python&logoColor=white) | Zones and training load |
+| Goals | ![Goals](https://img.shields.io/badge/Goals-2563EB?style=flat-square&logo=python&logoColor=white) | Progress and projection |
+| Reports | ![Reports](https://img.shields.io/badge/Reports-334155?style=flat-square&logo=markdown&logoColor=white) | Text, Markdown, CSV, JSON |
+
+<p align="center">
+  <img src="assets/architecture.svg" alt="Architecture at a glance" width="900">
+</p>
+
+- Full walkthrough: [`docs/visual-and-analytics-guide.md`](docs/visual-and-analytics-guide.md)
+- Runnable one-week example: `python3 examples/weekly_summary.py`
+- The example totals are covered by `tests/test_weekly_summary_example.py`.

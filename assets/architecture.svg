@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-label="Fitness Tracking Analytics architecture">
+<rect width="1200" height="540" fill="#f8fafc"/>
+<text x="600" y="54" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a">Architecture at a Glance</text>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<g><rect x="60" y="110" width="240" height="120" rx="20" fill="#ccfbf1" stroke="#0f766e" stroke-width="3"/><text x="180" y="158" font-size="25" font-weight="700" fill="#134e4a">CLI + API</text><text x="180" y="192" font-size="19" fill="#115e59">FitnessAPI facade</text></g>
+<g><rect x="480" y="110" width="240" height="120" rx="20" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/><text x="600" y="158" font-size="25" font-weight="700" fill="#1e3a8a">Domain Services</text><text x="600" y="192" font-size="19" fill="#1d4ed8">workouts · sleep · goals</text></g>
+<g><rect x="900" y="110" width="240" height="120" rx="20" fill="#fef3c7" stroke="#d97706" stroke-width="3"/><text x="1020" y="158" font-size="25" font-weight="700" fill="#78350f">Analytics</text><text x="1020" y="192" font-size="19" fill="#92400e">trends · correlations</text></g>
+<g><rect x="270" y="340" width="240" height="120" rx="20" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/><text x="390" y="388" font-size="25" font-weight="700" fill="#4c1d95">JSON Storage</text><text x="390" y="422" font-size="19" fill="#6d28d9">import · export</text></g>
+<g><rect x="690" y="340" width="240" height="120" rx="20" fill="#ffe4e6" stroke="#e11d48" stroke-width="3"/><text x="810" y="388" font-size="25" font-weight="700" fill="#881337">Reports</text><text x="810" y="422" font-size="19" fill="#be123c">text · Markdown · CSV</text></g>
+</g>
+<g stroke="#334155" stroke-width="5" fill="none"><path d="M300 170 H465"/><path d="M720 170 H885"/><path d="M560 230 L450 325"/><path d="M650 230 L760 325"/><path d="M1020 230 L880 325"/></g>
+<g fill="#334155"><polygon points="465,170 445,160 445,180"/><polygon points="885,170 865,160 865,180"/><polygon points="450,325 438,305 458,308"/><polygon points="760,325 742,308 762,305"/><polygon points="880,325 862,308 882,305"/></g>
+</svg>
