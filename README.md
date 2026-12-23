@@ -120,3 +120,19 @@ MIT — see `LICENSE`.
 - Full walkthrough: [`docs/visual-and-analytics-guide.md`](docs/visual-and-analytics-guide.md)
 - Runnable one-week example: `python3 examples/weekly_summary.py`
 - The example totals are covered by `tests/test_weekly_summary_example.py`.
+
+
+---
+
+## Project Logo & Analytics Guide
+
+<p align="center"><img src="assets/logo.svg" alt="Fitness Tracking Analytics logo" width="140"></p>
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![CLI](https://img.shields.io/badge/Interface-CLI%20%2B%20API-203a43)
+![Dependencies](https://img.shields.io/badge/Dependencies-Standard%20library%20only-57c7a3)
+
+- **Logo:** [`assets/logo.svg`](assets/logo.svg) — pulse line over activity bars.
+- **Guide:** [`docs/ANALYTICS_GUIDE.md`](docs/ANALYTICS_GUIDE.md) — how to read
+  workout, nutrition, sleep, body, heart-rate, goal and streak analytics,
+  and how weekly rollups and correlations should (and should not) be used.
